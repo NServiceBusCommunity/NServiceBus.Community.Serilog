@@ -11,7 +11,7 @@
     <PackageVersion Include="ProjectDefaults" Version="1.0.191" />
     <PackageVersion Include="Polyfill" Version="12.0.0" />
     <PackageVersion Include="Sbom" Version="1.0.0" />
-    <PackageVersion Include="Serilog" Version="4.4.0" />
+    <PackageVersion Include="Serilog" Version="4.4.1" />
     <PackageVersion Include="Serilog.Extensions.Logging" Version="11.0.0" />
     <PackageVersion Include="Serilog.Exceptions" Version="8.4.0" />
     <PackageVersion Include="Serilog.Sinks.Console" Version="6.1.1" />

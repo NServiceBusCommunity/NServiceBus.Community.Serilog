@@ -8,7 +8,7 @@ All projects live under `src/`. The SDK is pinned by `global.json`. Tests use Mi
 
 ```pwsh
 dotnet build src --configuration Release
-dotnet test --solution src/NServiceBus.Serilog.sln --configuration Release --no-build --no-restore
+dotnet test --solution src/NServiceBus.Serilog.slnx --configuration Release --no-build --no-restore
 ```
 
 Run a single test (TUnit / MTP filter syntax):

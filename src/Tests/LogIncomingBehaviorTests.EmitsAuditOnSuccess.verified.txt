@@ -10,7 +10,7 @@
     Extensions: {
       Serilog.ILogger: {},
       SagaStateChangeRecorder: {
-        Value: 
+        Value:
       }
     }
   },
